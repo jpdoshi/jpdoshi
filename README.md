@@ -12,7 +12,7 @@ Check out my <a href="https://thejddev.vercel.app">Portfolio Website</a> made wi
 ###
 
 <p align="left">
-<a href="#"><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,postman,git,docker,vscode,linux" /></a>
+<a href="#"><img src="https://skillicons.dev/icons?i=react,nextjs,laravel,tailwind,nodejs,bun,php,python,postman,git,docker,linux" /></a>
 </p>
 
 ###
